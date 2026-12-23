@@ -98,7 +98,7 @@ const DraggableList = ({
   // & subsections across parents are already tested as part of move blocks by
   // index in CourseOutline.test.jsx, just these functions which determine the
   // new index and parent are ignored.
-  // See https://github.com/openedx/frontend-app-course-authoring/pull/859#discussion_r1519199622
+  // See https://github.com/openedx/frontend-app-cour   se-authoring/pull/859#discussion_r1519199622
   // for more details.
   /* istanbul ignore next */
   const subsectionDragOver = (active, over, activeInfo, overInfo) => {

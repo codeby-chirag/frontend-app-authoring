@@ -43,6 +43,7 @@ import LicenseSection from './license-section';
 import ScheduleSidebar from './schedule-sidebar';
 import messages from './messages';
 import { useLoadValuesPrompt, useSaveValuesPrompt } from './hooks';
+import SkillsSection from './skills-section';
 
 const ScheduleAndDetails = ({ intl, courseId }) => {
   const courseSettings = useSelector(getCourseSettings);
@@ -123,6 +124,7 @@ const ScheduleAndDetails = ({ intl, courseId }) => {
     introVideo,
     description,
     learningInfo,
+    skills,
     enrollmentEnd,
     instructorInfo,
     enrollmentStart,
@@ -274,6 +276,8 @@ const ScheduleAndDetails = ({ intl, courseId }) => {
                       onChange={handleValuesChange}
                     />
                   )}
+                  <SkillsSection skills={skills} onChange={handleValuesChange} />
+                  
                   <IntroducingSection
                     title={title}
                     overview={overview}
